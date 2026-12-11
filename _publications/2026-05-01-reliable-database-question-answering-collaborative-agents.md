@@ -11,3 +11,5 @@ citation: 'Meng Zhang, Xiyue Wang, Yuanxi Peng, Wenjing Yang, Silin Yang, Ruochu
 ---
 
 **作者 Authors**: Meng Zhang, Xiyue Wang, Yuanxi Peng, Wenjing Yang, Silin Yang, **Ruochun Jin**
+
+**摘要 Abstract**: Large language model (LLM) based natural language interfaces to databases promise to democratize data access, yet their reliability remains a major obstacle: generated SQL queries may fail to execute, deviate from the intent of the question, or return unverified answers. This paper presents RAISR, a collaborative-agent framework for reliable database question answering. RAISR organizes multiple specialized agents to cooperate over the full answering pipeline: grounding natural language questions in the database schema, generating candidate SQL queries, executing them against the real database, and verifying the outputs through execution feedback and consistency checks. By combining collaborative reasoning with execution grounding and output validation, RAISR improves the trustworthiness of end-to-end database question answering. The framework has been integrated into the open-source toolkit JiuJiuBiao.

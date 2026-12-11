@@ -48,9 +48,9 @@ layout: default
         {{ content }}
 
         {% if page.paperurl and page.slidesurl %}
-          <p style="font-size: smaller"><a href="{{ page.paperurl }}">Download Paper</a> | <a href="{{ page.slidesurl }}">Download Slides</a></p>
+          <p style="font-size: smaller"><a href="{{ page.paperurl }}"><i class="fa fa-download" aria-hidden="true"></i> Download Paper 下载论文</a> | <a href="{{ page.slidesurl }}">Download Slides</a></p>
         {% elsif page.paperurl %}
-          <p style="font-size: smaller"><a href="{{ page.paperurl }}">Download Paper</a></p>
+          <p style="font-size: smaller"><a href="{{ page.paperurl }}"><i class="fa fa-download" aria-hidden="true"></i> Download Paper 下载论文</a></p>
         {% elsif page.slidesurl %}
           <p style="font-size: smaller"><a href="{{ page.slidesurl }}">Download Slides</a></p>
         {% endif %}

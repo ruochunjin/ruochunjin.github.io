@@ -11,3 +11,5 @@ citation: 'Chen Chen, Junsheng Chang, Xin Yang, Ruochun Jin, Li Shen, Kai Lu. &q
 ---
 
 **作者 Authors**: Chen Chen, Junsheng Chang, Xin Yang, **Ruochun Jin**, Li Shen, Kai Lu
+
+**摘要 Abstract**: Subgraph matching is a fundamental primitive in graph analytics, and GPUs are widely used to accelerate it. However, as real-world graphs keep growing, they increasingly exceed GPU memory capacity, forcing memory oversubscription in which host-device data transfer bandwidth becomes the dominant bottleneck. Existing GPU subgraph matching methods assume that the graph resides in GPU memory, and degrade severely under oversubscription. This paper presents PUMatch, a bandwidth-efficient DFS-based subgraph matching system designed for GPU memory oversubscription. By adopting a depth-first-search-based exploration strategy with a compact working set, PUMatch reduces host-device data movement and sustains high matching throughput even when the graph far exceeds GPU memory capacity.
